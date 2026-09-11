@@ -1,16 +1,59 @@
-# React + Vite
+# 👨‍💻 Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+My personal developer portfolio showcasing my projects, technical skills, experience, achievements, and interests in software development and machine learning.
 
-Currently, two official plugins are available:
+## 🌐 Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**[View Portfolio](https://portfolio-notjeff.vercel.app/)**
 
-## React Compiler
+## ✨ About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This portfolio is a central place to showcase my work and the technologies I'm learning and working with.
 
-## Expanding the Oxlint configuration
+It includes:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- 👨‍💻 About Me
+- 🛠️ Technical Skills
+- 🚀 Projects
+- 📄 Resume
+- 🏆 Achievements
+- 🔬 Research & Publications
+- 📫 Contact & Social Links
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React, JavaScript, HTML, CSS
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS
+- **Deployment:** Vercel
+- **Version Control:** Git & GitHub
+
+## 🚀 Featured Projects
+
+### SpotHole AI
+An AI-powered pothole detection system designed to detect potholes in real time and visualize road conditions.
+
+**Technologies:** YOLOv8, Python, FastAPI, React, Leaflet
+
+### Alzheimer’s Disease Detection
+A deep learning research project for detecting Alzheimer's disease from MRI scans, evaluating multiple CNN architectures.
+
+**Models:** MobileNetV2, ResNet50, InceptionV3
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Machine Learning
+- Computer Vision
+- Full-Stack Development
+- System Design
+
+## 📬 Connect With Me
+
+- **GitHub:** [notjeffff](https://github.com/notjeffff)
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/)
+- **Portfolio:** [portfolio-notjeff.vercel.app](https://portfolio-notjeff.vercel.app/)
+
+---
+
+⭐ If you find something interesting in this portfolio, feel free to explore the projects and repositories.

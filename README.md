@@ -1,59 +1,65 @@
-# 👨‍💻 Personal Portfolio
+# 👨‍💻 Jeff Herbert – Personal Website
 
-My personal developer portfolio showcasing my projects, technical skills, experience, achievements, and interests in software development and machine learning.
+CS undergraduate at VIT Chennai working on reliable machine learning and computer vision: evaluation that exposes subgroup and distribution-shift failures, and models efficient enough to deploy. Interested in medical imaging, fairness and applied computer vision.
 
 ## 🌐 Live Website
 
-**[View Portfolio](https://portfolio-notjeff.vercel.app/)**
+**[portfolio-omega-cyan-91.vercel.app](https://portfolio-omega-cyan-91.vercel.app/)**
 
-## ✨ About
+## ✨ What's on the site
 
-This portfolio is a central place to showcase my work and the technologies I'm learning and working with.
-
-It includes:
-
-- 👨‍💻 About Me
-- 🛠️ Technical Skills
+- 🔬 Research & Publications (published, accepted, and under review / submitted)
 - 🚀 Projects
+- 🛠️ Currently Working On
+- 🧰 Technical Skills
+- 🎓 Education
+- 👨‍💻 About Me
 - 📄 Resume
-- 🏆 Achievements
-- 🔬 Research & Publications
 - 📫 Contact & Social Links
 
-## 🛠️ Tech Stack
+## 🔬 Research
 
-- **Frontend:** React, JavaScript, HTML, CSS
-- **Build Tool:** Vite
-- **Styling:** Tailwind CSS
-- **Deployment:** Vercel
-- **Version Control:** Git & GitHub
+9 papers in total: 1 published (IEEE, ICNGN 2025), 2 accepted (ICCIDS 2027), and 6 under review or submitted. Full list with statuses and roles is on the [website](https://portfolio-omega-cyan-91.vercel.app/#research).
 
 ## 🚀 Featured Projects
 
+### Assistive Wearable Electronic Nose for Anosmia
+Team project (ongoing). An ESP32-based wearable that alerts people who cannot smell to smoke and gas leaks, spoiled or burning food, and body odour, using distinct vibration, light and sound patterns. Prototype built; university-approved; patent application in preparation.
+
+### Kirubai Charitable Trust Website
+Pro bono team project. A free website for a local charity trust, including an admin panel so staff can manage events, stories and gallery content.
+
+**Technologies:** Next.js, React, Tailwind, Supabase · [Live site](https://kirubaicharitabletrust.org/)
+
 ### SpotHole AI
-An AI-powered pothole detection system designed to detect potholes in real time and visualize road conditions.
+Real-time YOLOv8 road-hazard detection with a FastAPI inference backend and a map that scores route risk from detection density.
 
-**Technologies:** YOLOv8, Python, FastAPI, React, Leaflet
+**Technologies:** Python, YOLOv8, FastAPI, JavaScript · [GitHub](https://github.com/notjeffff/SpotHole-AI)
 
-### Alzheimer’s Disease Detection
-A deep learning research project for detecting Alzheimer's disease from MRI scans, evaluating multiple CNN architectures.
+### Women's Health Analytics & Risk Prediction
+Merged three healthcare datasets with feature engineering and SMOTE; compared five ML models, with SVM reaching macro F1 0.86 after tuning.
 
-**Models:** MobileNetV2, ResNet50, InceptionV3
+**Technologies:** Python, Scikit-learn, Tableau, Octave · [GitHub](https://github.com/notjeffff/Women-s-Health-Analytics)
 
-## 📚 Currently Learning
+## 🛠️ Tech Stack (this site)
 
-- Data Structures & Algorithms
-- Machine Learning
-- Computer Vision
-- Full-Stack Development
-- System Design
+- **Frontend:** React, JavaScript
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS
+- **Deployment:** Vercel
+
+Site content lives in `src/data/*.js` (publications, projects, skills, education); the sections in `src/components/sections/` render it.
+
+## 💻 Run locally
+
+```bash
+npm install
+npm run dev
+```
 
 ## 📬 Connect With Me
 
 - **GitHub:** [notjeffff](https://github.com/notjeffff)
-- **LinkedIn:** [LinkedIn](https://www.linkedin.com/)
-- **Portfolio:** [portfolio-notjeff.vercel.app](https://portfolio-notjeff.vercel.app/)
-
----
-
-⭐ If you find something interesting in this portfolio, feel free to explore the projects and repositories.
+- **LinkedIn:** [jeff-herbert](https://www.linkedin.com/in/jeff-herbert)
+- **Email:** [jeffherbert2106@gmail.com](mailto:jeffherbert2106@gmail.com)
+- **Website:** [portfolio-omega-cyan-91.vercel.app](https://portfolio-omega-cyan-91.vercel.app/)

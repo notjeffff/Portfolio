@@ -39,7 +39,7 @@ export function Education() {
                       {edu.degree} in {edu.major}
                     </p>
                     <p className="text-sm text-muted-foreground/60 mb-4">
-                      Expected Graduation: {edu.expectedGraduation}
+                      {edu.period}
                     </p>
                     
                     <div className="flex items-center justify-center md:justify-start gap-2 text-primary font-bold">

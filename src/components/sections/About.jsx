@@ -2,17 +2,17 @@ import { motion } from "framer-motion"
 import { SectionContainer } from "@/components/common/SectionContainer"
 import { SectionHeading } from "@/components/common/SectionHeading"
 import { Card, CardContent } from "@/components/ui/card"
-import { MapPin, GraduationCap, Award, Brain, Cpu, Database, Server, Sparkles } from "lucide-react"
+import { MapPin, GraduationCap, Award, Calendar, ShieldCheck, Scan, Stethoscope, Scale, Gauge } from "lucide-react"
 import { aboutData } from "@/data/portfolio"
 import { containerVariants, itemVariants } from "@/lib/animations"
 
 export function About() {
   const interests = [
-    { name: "Artificial Intelligence", icon: <Brain size={20} className="text-primary" /> },
-    { name: "Machine Learning", icon: <Cpu size={20} className="text-primary" /> },
-    { name: "Computer Vision", icon: <Sparkles size={20} className="text-primary" /> },
-    { name: "Backend Development", icon: <Server size={20} className="text-primary" /> },
-    { name: "Data Science", icon: <Database size={20} className="text-primary" /> },
+    { name: "Reliable Machine Learning", icon: <ShieldCheck size={20} className="text-primary" /> },
+    { name: "Computer Vision", icon: <Scan size={20} className="text-primary" /> },
+    { name: "Medical Imaging", icon: <Stethoscope size={20} className="text-primary" /> },
+    { name: "Fairness", icon: <Scale size={20} className="text-primary" /> },
+    { name: "Efficient Deployment", icon: <Gauge size={20} className="text-primary" /> },
   ]
 
   return (
@@ -49,10 +49,14 @@ export function About() {
                   <h4 className="text-xl font-bold text-foreground mb-2">
                     {aboutData.education.degree}
                   </h4>
-                  <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 text-muted-foreground text-sm font-medium">
+                  <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3 sm:gap-x-6 text-muted-foreground text-sm font-medium">
                     <span className="flex items-center gap-2">
                       <MapPin size={16} />
                       {aboutData.education.institution}
+                    </span>
+                    <span className="flex items-center gap-2">
+                      <Calendar size={16} />
+                      {aboutData.education.period}
                     </span>
                     <span className="flex items-center gap-2 text-primary">
                       <Award size={16} />

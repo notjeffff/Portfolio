@@ -11,8 +11,8 @@ export function Home() {
   return (
     <main className="flex-1 w-full flex flex-col">
       <Hero />
-      <Projects />
       <Research />
+      <Projects />
       <CurrentlyWorkingOn />
       <Skills />
       <Education />

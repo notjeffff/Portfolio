@@ -1,17 +1,19 @@
 export const currentWork = [
   {
-    title: "SpotHole AI",
+    // Patent application in preparation: keep this description high level (no technical details).
+    title: "Assistive Wearable Electronic Nose",
     status: "In Progress",
-    description: "Currently improving the platform with better object detection, interactive mapping, route risk analysis, deployment, and overall user experience."
+    description: "Team project: an ESP32-based wearable that alerts people with anosmia to smoke, gas leaks, spoiled or burning food, and body odour. Prototype built; patent application in preparation."
   },
   {
+    title: "SpotHole AI",
+    status: "In Progress",
+    description: "YOLOv8 road-hazard detection with a FastAPI inference backend and a map interface that scores route risk from detection density."
+  },
+  {
+    // TODO(Jeff): confirm this is still active (carried over from the previous site).
     title: "Gastrointestinal Disease Detection",
     status: "In Progress",
     description: "Developing a lightweight deep learning system for automated gastrointestinal disease detection from endoscopic images using the Kvasir dataset."
-  },
-  {
-    title: "CrossVerify",
-    status: "In Progress",
-    description: "Building a cross-modal AI framework for detecting forged Indian identity documents using OCR, QR validation, checksum verification, and deep learning on synthetic datasets."
   }
 ];

@@ -1,13 +1,13 @@
 export const heroData = {
   name: "Jeff Herbert",
-  subtitle: "Computer Science Student",
+  subtitle: "B.Tech Computer Science and Engineering · VIT Chennai",
   tags: [
-    "Artificial Intelligence",
-    "Machine Learning",
+    "Reliable Machine Learning",
     "Computer Vision",
-    "Software Engineering"
+    "Medical Imaging",
+    "Fairness"
   ],
-  description: "I build AI powered applications, computer vision systems, machine learning solutions, and full stack software focused on solving real world problems.",
+  description: "I work on reliable machine learning and computer vision, especially evaluation that exposes subgroup and distribution-shift failures, and models efficient enough to deploy.",
   links: {
     resume: "/resume",
     github: "https://github.com/notjeffff",
@@ -19,17 +19,18 @@ export const heroData = {
 export const aboutData = {
   education: {
     degree: "B.Tech Computer Science and Engineering",
-    institution: "VIT Chennai",
-    cgpa: "9.12"
+    institution: "Vellore Institute of Technology (VIT), Chennai",
+    period: "July 2024 – May 2028 (expected)",
+    cgpa: "9.12/10"
   },
-  interestsParagraph: "I am deeply passionate about pushing the boundaries of what is possible with Artificial Intelligence and Machine Learning. My core interests lie in developing robust Computer Vision systems and scalable Backend architectures. I thrive on translating complex Data Science concepts into performant, real-world applications that solve tangible problems."
+  interestsParagraph: "My research interests are reliable machine learning and computer vision, especially evaluation that exposes subgroup and distribution-shift failures, and models efficient enough to deploy. I am particularly interested in medical imaging, fairness, and applied computer vision."
 };
 
 export const navLinks = [
   { name: "Home", href: "#hero" },
   { name: "About", href: "#about" },
-  { name: "Projects", href: "#projects" },
   { name: "Research", href: "#research" },
+  { name: "Projects", href: "#projects" },
   { name: "Currently Working On", href: "#current-work" },
   { name: "Skills", href: "#skills" },
   { name: "Education", href: "#education" }

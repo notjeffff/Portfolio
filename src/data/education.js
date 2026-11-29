@@ -1,9 +1,9 @@
 export const education = [
   {
-    institution: "VIT Chennai",
+    institution: "Vellore Institute of Technology (VIT), Chennai",
     degree: "Bachelor of Technology",
     major: "Computer Science and Engineering",
-    expectedGraduation: "2028",
-    cgpa: "9.12"
+    period: "July 2024 – May 2028 (expected)",
+    cgpa: "9.12/10"
   }
 ];

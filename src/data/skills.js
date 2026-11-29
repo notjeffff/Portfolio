@@ -1,22 +1,18 @@
 export const skills = [
   {
-    category: "Programming Languages",
-    items: ["Java", "Python", "C", "JavaScript", "SQL"]
+    category: "Languages",
+    items: ["Python", "Java", "C++", "C", "JavaScript", "SQL"]
   },
   {
-    category: "AI & Machine Learning",
-    items: ["YOLOv8", "OpenCV", "TensorFlow", "Scikit-learn", "Pandas", "NumPy", "XGBoost"]
+    category: "ML & Computer Vision",
+    items: ["PyTorch", "TensorFlow", "Scikit-learn", "NumPy", "Pandas", "YOLOv8", "CNNs", "Transformers", "Image Segmentation"]
   },
   {
-    category: "Backend",
-    items: ["FastAPI", "Node.js", "Express", "REST APIs"]
+    category: "Backend & Data",
+    items: ["FastAPI", "Node.js", "REST APIs", "PostgreSQL", "MySQL", "SQLite", "Supabase"]
   },
   {
-    category: "Databases",
-    items: ["MySQL", "PostgreSQL", "SQLite"]
-  },
-  {
-    category: "Developer Tools",
-    items: ["Git", "GitHub", "Tableau", "VS Code", "Jupyter Notebook", "Octave"]
+    category: "Tools & Web",
+    items: ["Git", "GitHub", "React", "Next.js", "Tailwind CSS", "Tableau", "Octave"]
   }
 ];

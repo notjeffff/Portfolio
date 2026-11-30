@@ -35,13 +35,6 @@ export const publicationGroups = [
         result: "With training on all six skin types, sensitivity at FST VI was 0.48 vs 0.73–0.77 for FST I–IV, while a light/dark split showed only a 0.04 difference.",
         takeaway: "Audits should report sensitivity per Fitzpatrick type, not aggregated bins."
         // TODO(Jeff): add a link (preprint or proceedings) once available.
-      },
-      {
-        title: "Deep Learning Based Cherry Segmentation in Natural Orchard Environments: A Comparative Analysis of U-Net Variants",
-        status: "Accepted",
-        venue: "ICCIDS 2027",
-        role: "First author: built the U-Net models and ran the experiments."
-        // TODO(Jeff): full author list.
       }
     ]
   },
@@ -87,6 +80,17 @@ export const publicationGroups = [
         // TODO(Jeff): which Springer Nature journal?
         venue: "Springer Nature",
         role: "First author: designed and implemented the Swin U-Net segmentation model."
+      }
+    ]
+  },
+  {
+    heading: "Completed",
+    papers: [
+      {
+        title: "Deep Learning Based Cherry Segmentation in Natural Orchard Environments: A Comparative Analysis of U-Net Variants",
+        // Paper is finished but has not been submitted anywhere yet, so no venue is shown.
+        status: "Completed, not yet submitted",
+        role: "First author: built the U-Net models and ran the experiments."
       }
     ]
   }

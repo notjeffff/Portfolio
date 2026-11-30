@@ -94,6 +94,7 @@ const groupIcons = {
   "Published": BookOpen,
   "Accepted": CheckCircle2,
   "Under Review / Submitted": Clock,
+  "Completed": FileText,
 }
 
 // One status group with a timeline node on the left (desktop) or a dot (mobile)
@@ -150,10 +151,12 @@ function PaperCard({ paper, large = false }) {
           >
             {paper.status}
           </Badge>
-          <span className="text-sm font-medium text-muted-foreground flex items-center gap-2">
-            <BookOpen className="w-4 h-4 shrink-0" />
-            {paper.venue}
-          </span>
+          {paper.venue && (
+            <span className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+              <BookOpen className="w-4 h-4 shrink-0" />
+              {paper.venue}
+            </span>
+          )}
         </div>
 
         <h4 className={cn(

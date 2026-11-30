@@ -8,7 +8,7 @@ CS undergraduate at VIT Chennai working on reliable machine learning and compute
 
 ## ✨ What's on the site
 
-- 🔬 Research & Publications (published, accepted, and under review / submitted)
+- 🔬 Research & Publications (published, accepted, under review / submitted, and completed)
 - 🚀 Projects
 - 🛠️ Currently Working On
 - 🧰 Technical Skills
@@ -19,7 +19,7 @@ CS undergraduate at VIT Chennai working on reliable machine learning and compute
 
 ## 🔬 Research
 
-9 papers in total: 1 published (IEEE, ICNGN 2025), 2 accepted (ICCIDS 2027), and 6 under review or submitted. Full list with statuses and roles is on the [website](https://portfolio-omega-cyan-91.vercel.app/#research).
+9 papers in total: 1 published (IEEE, ICNGN 2025), 1 accepted (ICCIDS 2027), 6 under review or submitted, and 1 completed but not yet submitted. Full list with statuses and roles is on the [website](https://portfolio-omega-cyan-91.vercel.app/#research).
 
 ## 🚀 Featured Projects
 
